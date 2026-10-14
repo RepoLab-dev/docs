@@ -10,7 +10,7 @@
 
 == 2026-08-17
 
-* Org homepage is `repolabs.dev` (not `.com`). GitHub org login is `RepoLab-dev`.
+* GitHub org login is `RepoLab-dev`.
 
 == 2026-08-15
 
