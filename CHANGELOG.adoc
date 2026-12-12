@@ -1,5 +1,9 @@
 = Changelog
 
+== 2026-12-12 -- Facto v0.5 and Valentus 4
+
+* Moved the hub from Valentus `v2` with `build-stack` and the Lunr extension to the rolling Facto stack `v0.5` (hub profile: search, nav, Ask box and diagnostics) and the rolling Valentus `v4` bundle, and refreshed the lockfile. The footer override now includes the Valentus 4 light/dark toggle slot.
+
 == 2026-09-10 -- Publish robots.txt with sitemap
 
 * Antora `site.robots` now emits `/robots.txt` with an absolute `Sitemap:` line for the production host.
