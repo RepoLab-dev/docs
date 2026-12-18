@@ -16,6 +16,8 @@ antora:
   extensions:
     - require: '@antora-supplemental/facto-stack'
       profile: hub
+      changelogAggregator:
+        component: repolabs
 
 content:
   sources:

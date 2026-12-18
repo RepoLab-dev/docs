@@ -1,0 +1,40 @@
+= Docs Site Changelog
+:navtitle: Docs Site
+:changelog-scope: site
+:toclevels: 3
+:description: Changes to the RepoLab documentation hub — Antora build, Facto stack extensions, Valentus UI theme, and deployment.
+:keywords: changelog, docs site changelog, facto-stack, valentus, antora, repolab
+
+Changes to the RepoLab documentation hub infrastructure (`repolab-dev/docs`, Facto stack, Valentus theme, and GitHub Pages deploy). For org-wide milestones see xref:changelog/org.adoc[Org-wide Changelog]; for the auto-aggregated combined view see xref:../changelog.adoc[Combined Changelog].
+
+== 2026-12-18
+
+=== Four-scope changelog hub and changelog-aggregator
+
+* Configured `@antora-supplemental/changelog-aggregator` via `@antora-supplemental/facto-stack` (`v0.5.18`) with `hostComponent: repolabs`, splitting org and site history and emitting `/changelog-feed.json`.
+
+== 2026-12-12
+
+=== Facto v0.5 and Valentus 4
+
+* Migrated the hub from legacy `build-stack` and Valentus `v2` to rolling `@antora-supplemental/facto-stack` (`v0.5`) and Valentus `v4`.
+
+== 2026-09-10
+
+=== Publish robots.txt with sitemap
+
+* Antora `site.robots` now emits `/robots.txt` with an absolute `Sitemap:` line for the production host.
+
+== 2026-08-18
+
+=== Pages HTTPS CNAME
+
+* Publish a `CNAME` in the Pages artifact so GitHub can issue HTTPS for `docs.repolab.dev`.
+* Detail: xref:changelog-details/2026-08-18 - pages-https-cname.adoc[Pages HTTPS CNAME].
+
+== 2026-08-15
+
+=== Initial Antora docs hub
+
+* Initial Antora docs hub (Valentus v2) with product, org, and provider placeholders.
+* Detail: xref:changelog-details/2026-08-15 - initial-docs-hub.adoc[Initial docs hub].

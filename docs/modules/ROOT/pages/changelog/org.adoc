@@ -1,0 +1,21 @@
+= Org-wide Changelog
+:navtitle: Org-wide Changelog
+:changelog-scope: org
+:toclevels: 3
+:description: Notable organization-wide updates across RepoLab.
+:keywords: changelog, org-wide changelog, repolab
+:page-aliases: repolabs::changelog/org-wide.adoc
+
+This page is the org-wide changelog for RepoLab. For Docs Site infrastructure changes see xref:changelog/site.adoc[Docs Site Changelog]; for the auto-aggregated combined view across all scopes see xref:../changelog.adoc[Combined Changelog].
+
+== 2026-12-18
+
+=== Four-scope changelog layout
+
+* Adopted `@antora-supplemental/changelog-aggregator` (`facto-stack` `v0.5.18`), migrating root `CHANGELOG.adoc` and `changelog-details/` into Antora (`changelog/org.adoc`, `changelog/site.adoc`, and `docs/satellites.yml`).
+
+== 2026-08-17
+
+=== GitHub organization login
+
+* GitHub org login is `RepoLab-dev`.

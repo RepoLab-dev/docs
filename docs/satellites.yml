@@ -1,0 +1,22 @@
+satellites:
+  - repo: repolab-dev/agent-rules
+    title: RepoLab Agent Rules
+    url: https://github.com/repolab-dev/agent-rules
+    changelogUrl: https://github.com/repolab-dev/agent-rules/blob/main/CHANGELOG.adoc
+    section: Agent Rules
+    latestDate: "2026-11-20"
+    summary: Docs template pointer.
+  - repo: repolab-dev/.github
+    title: RepoLab Org Profile
+    url: https://github.com/repolab-dev/.github
+    changelogUrl: https://github.com/repolab-dev/.github/blob/main/CHANGELOG.adoc
+    section: Org Config
+    latestDate: "2026-11-20"
+    summary: Docs template pointer.
+  - repo: repolab-dev/website
+    title: RepoLab Website
+    url: https://github.com/repolab-dev/website
+    changelogUrl: https://github.com/repolab-dev/website/blob/main/CHANGELOG.adoc
+    section: Marketing Site
+    latestDate: "2026-10-13"
+    summary: ZT Nature Medium homepage hero title and single-domain repolab.dev routing.

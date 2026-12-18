@@ -1,21 +1,8 @@
 = Changelog
 
-== 2026-12-12 -- Facto v0.5 and Valentus 4
+Canonical changelog history for the RepoLab hub and organization lives in Antora docs:
 
-* Moved the hub from Valentus `v2` with `build-stack` and the Lunr extension to the rolling Facto stack `v0.5` (hub profile: search, nav, Ask box and diagnostics) and the rolling Valentus `v4` bundle, and refreshed the lockfile. The footer override now includes the Valentus 4 light/dark toggle slot.
-
-== 2026-09-10 -- Publish robots.txt with sitemap
-
-* Antora `site.robots` now emits `/robots.txt` with an absolute `Sitemap:` line for the production host.
-
-== 2026-08-18
-
-* Publish a `CNAME` in the Pages artifact so GitHub can issue HTTPS for `docs.repolab.dev`. Details: link:changelog-details/2026-08-18 - pages-https-cname.adoc[pages-https-cname].
-
-== 2026-08-17
-
-* GitHub org login is `RepoLab-dev`.
-
-== 2026-08-15
-
-* Initial Antora docs hub (Valentus v2) with product, org, and provider placeholders.
+* Combined Changelog (auto-aggregated):: https://docs.repolab.dev/repolabs/changelog.html (link:docs/modules/ROOT/pages/changelog.adoc[`docs/modules/ROOT/pages/changelog.adoc`])
+* Org-wide Changelog:: https://docs.repolab.dev/repolabs/changelog/org.html (link:docs/modules/ROOT/pages/changelog/org.adoc[`docs/modules/ROOT/pages/changelog/org.adoc`])
+* Docs Site Changelog:: https://docs.repolab.dev/repolabs/changelog/site.html (link:docs/modules/ROOT/pages/changelog/site.adoc[`docs/modules/ROOT/pages/changelog/site.adoc`])
+* Detail pages:: link:docs/modules/ROOT/pages/changelog-details/[`docs/modules/ROOT/pages/changelog-details/`]
